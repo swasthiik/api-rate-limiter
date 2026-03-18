@@ -1,4 +1,0 @@
-include requirements.txt
-include README.md
-include README-0.2.0.md
-include MANIFEST.in
